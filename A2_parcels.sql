@@ -1,3 +1,5 @@
+-- James Smith's query 
+-- It finds sales over $300,000 where the owner lives in Bemidji
 CREATE OR REPLACE VIEW student.v_parcels_final AS
 SELECT
 	defaultdb.enterprise.parcels_core.pin,
